@@ -1,0 +1,1 @@
+# fubako-releases
